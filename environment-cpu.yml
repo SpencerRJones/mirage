@@ -1,0 +1,15 @@
+# environment-cpu.yml
+name: mirage
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - jupyter
+  - pytorch
+  - torchvision
+  - cpuonly
+  - pip
